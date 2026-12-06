@@ -1,0 +1,8 @@
+streamlit>=1.50
+numpy
+pandas
+scipy
+scikit-learn==1.6.1
+scikit-image
+pillow
+joblib
