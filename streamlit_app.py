@@ -179,6 +179,8 @@ def main():
 
     st.divider()
     st.caption(NOTICE)
+    st.caption("Built on the public BrEaST-Lesions-USG dataset (Pawłowska et al., 2024, TCIA, CC BY 4.0, "
+               "https://doi.org/10.7937/9WKK-Q141). Example images are from this dataset, unmodified.")
 
 
 main()
