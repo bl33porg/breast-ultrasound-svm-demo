@@ -8,3 +8,8 @@ https://doi.org/10.7937/9WKK-Q141
 
 Course prototype for research and educational purposes. Not a medical device. Not for clinical use.
 Code and training pipeline: [[link to the team repository](https://github.com/ariellesabbah/EXSU500)].
+
+
+## Licence
+Code: MIT (see `LICENSE`). Example images: BrEaST-Lesions-USG, © the dataset authors, CC BY 4.0
+(https://doi.org/10.7937/9WKK-Q141).
